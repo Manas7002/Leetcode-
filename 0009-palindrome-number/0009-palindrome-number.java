@@ -14,6 +14,11 @@ class Solution {
             rev = rev * 10 + digit;
         }
 
-        return rev == original;
+        if (rev == original) {
+            return true;
+        }
+        else {
+            return false;
+        }
     }
 }
