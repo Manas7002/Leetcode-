@@ -8,3 +8,14 @@
 | 🔢 **Total** | **47** |
 
 _Last Updated automatically via GitHub Actions_
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Manas7002/Leetcode-/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Manas7002/Leetcode-/tree/master/0344-reverse-string) |
+<!---LeetCode Topics End-->
